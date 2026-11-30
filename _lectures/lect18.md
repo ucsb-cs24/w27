@@ -1,13 +1,13 @@
 ---
-num: ""
+num: "lect17"
 sequence: 18
 desc: "Final Review"
-ready: false
+ready: true
 pdfurl: /lectures/CS24_FinalPractice.pdf
 annotatedpdfurl: /lectures/CS24_FinalPractice_ann.pdf
 annotatedready: false
 handouturl: https://bit.ly/one-problem-to-rule-them-all
-handoutready: false
+handoutready: true
 ---
 
 ## Final Exam Logistics

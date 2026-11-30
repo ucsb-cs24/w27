@@ -1,5 +1,5 @@
 ---
-num: "lect17"
+num: ""
 sequence: 19
 desc: "Quiz 4 + Reflection"
 ready: false
