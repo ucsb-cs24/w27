@@ -15,7 +15,7 @@ Welcome to CS24! The goal of this class is to solve problems efficiently using d
 
 **Instructor:** {{site.instructor}} &nbsp; | &nbsp; **Office Hours:** {{site.office_hours}}
 
-**Lectures:** {{site.lecture_times}}, {{site.lecture_location}} &nbsp; | &nbsp; 
+**Lectures:** {{site.lecture_times}}, {{site.lecture_location}} &nbsp; | &nbsp; **Canvas:** [CMPSC 24 W27](https://ucsb.instructure.com/courses/36939) &nbsp; | &nbsp; **iClicker:** [Join]({{site.iclicker_join_link}})
 
 ---
 **Sections:** {{site.lab_times}} in Phelps 3525 &nbsp; 
