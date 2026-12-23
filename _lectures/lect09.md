@@ -2,10 +2,10 @@
 num: "lect09"
 sequence: 9
 desc: "Priority Queue"
-ready: true
+ready: false
 pdfurl: /lectures/CS24_Lecture9.pdf
 pre-reading: "Savitch: 1.2, 8.4 (Priority Queues)"
-annotatedready: true
+annotatedready: false
 annotatedpdfurl: /lectures/CS24_Lecture9_ann.pdf
 handouturl: https://docs.google.com/document/d/14HdKnR8MlSc_W2oCXoDsc6bM22DZIusPrfZR9ACTDNU/edit?usp=sharing
 handoutready: false

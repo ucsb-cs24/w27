@@ -67,7 +67,7 @@ Generated files will be in the `_site/` directory.
 - `_lectures/` - Lecture slides and notes
 - `_lab/` - Lab assignments
 - `_pa/` - Programming assignments
-- `_info/` - Course information (syllabus, staff, calendar)
+- `_info/` - Course information (syllabus, calendar)
 - `_exam/` - Exam information
 
 ### Key Files
@@ -105,7 +105,6 @@ See LICENSE file for details.
 ## Support
 
 For issues or questions:
-- Course staff: See staff page on the website
 - Technical issues: Contact the instructor
 
 ---

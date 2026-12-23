@@ -1,8 +1,8 @@
 ---
 num: "lect08"
 sequence: 8
-desc: "Quiz 2"
-ready: true
+desc: "Quiz 1"
+ready: false
 ---
 
 # Topics 

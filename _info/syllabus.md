@@ -46,7 +46,7 @@ Ed (accessible via the course site on Canvas) is the main communication channel 
 ### Grading
 - **Programming Assignments**: 20% (labs + larger projects)
 - **Practice (Caliber Coding Practice/Homework)**: 10% (preparation for quizzes and mock interview)
-- **Quizzes**: 20% (4 quizzes during lecture, lowest quiz score replaced by final exam score if final score is higher)
+- **Quizzes**: 20% (3 quizzes during lecture, lowest quiz score replaced by final exam score if final score is higher)
 - **Mock Interview**: 15%
 - **Final Exam**: 35%
 
@@ -54,10 +54,10 @@ Grading follows standard scale.
 
 ### Quizzes (20%)
 Quizzes are given during lecture to help you stay on track and assess your understanding of recent material.
-- **Schedule**: Weeks 2 onward. See lecture schedule for quiz dates
+- **Schedule**: Weeks 2 onward. There are 3 quizzes; see lecture schedule for quiz dates
 - **Format**: 30 minutes, given at the beginning or end of lecture
 - **Coverage**: Material from the previous 2-3 weeks
-- **Grading**: Each quiz is worth 5%. 
+- **Grading**: Each quiz is worth about 6.67% (20% ÷ 3).
 - **Make-ups**: No make-ups for missed quizzes; use the provision of final exam replacing the lowest quiz scores
 - **Content**: Mix of conceptual questions, code reading, and short coding problems
 

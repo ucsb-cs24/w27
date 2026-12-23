@@ -2,13 +2,13 @@
 num: "lect07"
 sequence: 7
 desc: "Stack + Queue"
-ready: true
+ready: false
 pre-reading: "Savitch: 7.1 - 7.4, 8.1 - 8.4"
 pdfurl: /lectures/CS24_Lecture7.pdf
-annotatedready: true
+annotatedready: false
 annotatedpdfurl: /lectures/CS24_Lecture7_ann.pdf
 handouturl: https://docs.google.com/document/d/16E5QiUHjBCW4HDfmF0XSnYJEUzLgRCp7sEEpufNOX4A/edit?tab=t.0
-handoutready: true
+handoutready: false
 ---
 # Code from lecture
 [{{site.lect_repo}}/tree/main/{{page.num}}]({{site.lect_repo}}/tree/main/{{page.num}})

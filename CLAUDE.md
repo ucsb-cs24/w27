@@ -83,7 +83,7 @@ The site uses Jekyll collections to organize different types of content. Each co
    - Require starter code from GitHub (e.g., `https://github.com/ucsb-cs24-w26/STARTER-lab05`)
 
 4. **`_info/`** - Course information pages
-   - Contains: `syllabus.md`, `staff.md`, `calendar.md`
+   - Contains: `syllabus.md`, `calendar.md`
    - Layout: `default` or `handout`
 
 5. **`_exam/`** - Exam information

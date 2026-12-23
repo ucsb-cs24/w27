@@ -2,10 +2,10 @@
 
 layout: lab
 num: lab01
-ready: true
+ready: false
 desc: "Implementing a linked list- OOP style"
-assigned: 2026-10-05 09:00:00.00-08:00
-due: 2026-10-16 23:59:00.00-08:00
+assigned: 2027-01-11 09:00:00.00-08:00
+due: 2027-01-22 23:59:00.00-08:00
 ---
 
 ## Collaboration policy

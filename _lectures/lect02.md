@@ -2,10 +2,10 @@
 num: "lect02"
 sequence: 2
 desc: "Operator Overloading, and the Big Four"
-ready: true
+ready: false
 pre-reading: "Savitch: 4.3 - 4.4, 5.1, 5.3"
 pdfurl: /lectures/CS24_Lecture2.pdf
-annotatedready: true
+annotatedready: false
 annotatedpdfurl: /lectures/CS24_Lecture2_ann.pdf
 handouturl: https://docs.google.com/document/d/1sljCnbOx8txR99VrWBfCDQ9QMC7QGPegnFXx5Y1DPUk/edit?tab=t.0
 handoutready: false

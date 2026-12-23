@@ -3,46 +3,39 @@ plugins:
   - jekyll-include-cache
 
 # Lecture schedule configuration
-lect_repo: https://github.com/ucsb-cs24-f26/cs24-f26-lectures
+lect_repo: https://github.com/ucsb-cs24-w27/cs24-w27-lectures
 start_week: 1
-start_date: 2026-09-27       # First day of instruction
-dates_based_on: 2026-09-27   # Assignment dates currently use this quarter's start; updated by sync_dates.rb
+start_date: 2027-01-04       # First day of instruction
+dates_based_on: 2027-01-04   # Assignment dates currently use this quarter's start; updated by sync_dates.rb
 num_weeks: 10
 extra_exam_week: true
-lecture_days: [1, 3]  # 1=Monday, 3=Wednesday (use [2, 4] for Tue/Thu)
-holidays:
-  - date: "2026-11-11"
-    desc: "Veterans Day"
-  - date: "2026-11-26"
-    desc: "Thanksgiving"
-  - date: "2026-11-27"
-    desc: "Thanksgiving"
+lecture_days: [2, 4]  # 2=Tuesday, 4=Thursday
+holidays: []   # MLK Day (1/18) and Presidents Day (2/15) are Mondays; no TR lectures affected
 
 remote_theme: ucsb-cs-course-repos/course-repo-jekyll-theme
 #remote_theme: pmarsceill/just-the-docs@v0.3.3
-url: https://ucsb-cs24.github.io/f26
-baseurl: "/f26"
+url: https://ucsb-cs24.github.io/w27
+baseurl: "/w27"
 instructor: "Diba Mirza"
-name: "CS24 Fall 2026"
+name: "CS24 Winter 2027"
 course: "CS24"
 course_title: "Problem Solving with Computers II"
-title: "UCSB CS24 F26"
-github_url: https://github.com/ucsb-cs24/f26
+title: "UCSB CS24 W27"
+github_url: https://github.com/ucsb-cs24/w27
 iclicker_join_link: https://join.iclicker.com/BCRL
-qtr: "f26"
-quarter: "Fall 2026"
-lecture_times: "MW 12:30p - 1:45p"
-lecture_location: "GIRV 1004"
+qtr: "w27"
+quarter: "Winter 2027"
+lecture_times: "TR 9:30a - 10:45a"
+lecture_location: "ILP 2302"
 office_hours: "T: noon - 2p, HFH 2119"
-lab_times: "R: 10a - 10:50a , 1p - 1:50p, Phelps 3525"
+lab_times: "F: 11a - 11:50a, 12p - 12:50p, 1p - 1:50p, Phelps 3525"
 section_slides_url: https://drive.google.com/drive/folders/14KgfwI2liRO3NQUpe3M5pMnak6nWzyOf?usp=drive_link
-tas: "Sarah Canto Hyatt"
-ulas: "Christian	Kantchev, Nikita Huynh, Nandini Dharwadkar, Aiden Shi, Kyle Manternach"
-gsrs: "Nikhil Kapasi"
+tas: "Sarah Canto Hyatt, Ziqi Wen, Deepak Nathani"
+ulas: "Christian Kantchev, Nikita Huynh, Nandini Dharwadkar, Derek Kirschbaum, Kyle Manternach"
 class_org:
-   name: ucsb-cs24-f26
-   url: https://github.com/ucsb-cs24-f26
-   githublinker: CS24 f26
+   name: ucsb-cs24-w27
+   url: https://github.com/ucsb-cs24-w27
+   githublinker: CS24 w27
 
 
 instructor_url: https://ucsb-cs24.github.io/instructor
@@ -51,16 +44,16 @@ instructor_url: https://ucsb-cs24.github.io/instructor
 # (e.g. {{ site.final_exam_date | date: "%A, %B %-d, %Y" }}) so pages like
 # the syllabus and final-review lecture never go stale. Keep in sync with
 # the "Final Exam" entry in cal_dates below.
-final_exam_date: 2026-12-08
-final_exam_time: "Noon - 3:00 PM"
+final_exam_date: 2027-03-16
+final_exam_time: "8:00 AM - 11:00 AM"
 
 cal_dates: >
   [
-  {"label":"First day of classes", "date":"2026-09-27" },
-  {"label":"Drop deadline (no W grade)","date":"2026-10-21" },
-  {"label":"Instruction Ends", "date":"2026-12-04" },
-  {"label":"Final Exam", "date":"2026-12-08" },
-  {"label":"Quarter Ends", "date":"2026-12-11" }
+  {"label":"First day of classes", "date":"2027-01-04" },
+  {"label":"Drop deadline (no W grade)","date":"2027-01-22" },
+  {"label":"Instruction Ends", "date":"2027-03-12" },
+  {"label":"Final Exam", "date":"2027-03-16" },
+  {"label":"Quarter Ends", "date":"2027-03-19" }
   ]
 
 kramdown:

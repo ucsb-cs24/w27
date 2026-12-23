@@ -22,8 +22,6 @@ Welcome to CS24! The goal of this class is to solve problems efficiently using d
 [Link to section slides]({{site.section_slides_url}})  &nbsp;  
 
 ---
-**Graduate Student Researcher:** {{site.gsrs}}  &nbsp; 
-
 **Teaching Assistants (TAs)** {{site.tas}}  &nbsp; 
 
 
@@ -54,23 +52,20 @@ Pre-reading assignments in the lecture schedule use these shortforms (e.g., "Sav
 
 ### Quizzes
 
-There are **4 quizzes** given during lecture. The lowest quiz score will be replaced by the final exam score if the final score is higher.
+There are **3 quizzes** given during lecture. The lowest quiz score will be replaced by the final exam score if the final score is higher.
 
-{% capture quiz1_date %}{% include compute_lecture_date.liquid sequence=4 %}{% endcapture %}
+{% capture quiz1_date %}{% include compute_lecture_date.liquid sequence=8 %}{% endcapture %}
 {% assign quiz1_date = quiz1_date | strip %}
-{% capture quiz2_date %}{% include compute_lecture_date.liquid sequence=8 %}{% endcapture %}
+{% capture quiz2_date %}{% include compute_lecture_date.liquid sequence=13 %}{% endcapture %}
 {% assign quiz2_date = quiz2_date | strip %}
-{% capture quiz3_date %}{% include compute_lecture_date.liquid sequence=13 %}{% endcapture %}
+{% capture quiz3_date %}{% include compute_lecture_date.liquid sequence=17 %}{% endcapture %}
 {% assign quiz3_date = quiz3_date | strip %}
-{% capture quiz4_date %}{% include compute_lecture_date.liquid sequence=19 %}{% endcapture %}
-{% assign quiz4_date = quiz4_date | strip %}
 
 | Quiz | Date |
 |------|------|
 | Quiz 1 | <time datetime="{{ quiz1_date }}">{{ quiz1_date | date: "%A, %B %-d, %Y" }}</time> |
 | Quiz 2 | <time datetime="{{ quiz2_date }}">{{ quiz2_date | date: "%A, %B %-d, %Y" }}</time> |
 | Quiz 3 | <time datetime="{{ quiz3_date }}">{{ quiz3_date | date: "%A, %B %-d, %Y" }}</time> |
-| Quiz 4 | <time datetime="{{ quiz4_date }}">{{ quiz4_date | date: "%A, %B %-d, %Y" }}</time> |
 
 Quizzes are 30 minutes at the beginning or end of lecture. No make-ups; see the [syllabus]({{site.baseurl}}/info/syllabus/) for full policy.
 

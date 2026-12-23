@@ -27,13 +27,13 @@ main_dropdown:
        url: /resources_list/
 
 offerings:
-   title: F26
+   title: W27
    url: /
-   baseurl: /f26
+   baseurl: /w27
    items:
-      - title: F26-Home
+      - title: W27-Home
         url: /
-        baseurl: /f26
+        baseurl: /w27
 
 offering_links:
   - title: Assignments
@@ -46,11 +46,11 @@ offering_links:
     url: /info/mock_interview/
     description: "Mock Interview Guide"
   - title: Ed
-    url:  https://edstem.org/us/courses/106255/discussion
+    url:  https://edstem.org/us/courses/109431/discussion
     description: "Q&A Forum"
   - title: Github
     dropdown:
-       - title: ucsb-cs24-f26
-         url: https://github.com/ucsb-cs24-f26
+       - title: ucsb-cs24-w27
+         url: https://github.com/ucsb-cs24-w27
 
 
