@@ -8,7 +8,7 @@ ready: true
 
 ## Overview
 
-Mock interviews are worth **10% of your course grade** and provide an opportunity to practice technical problem-solving and communication skills in a supportive environment. You will complete one 20-minute mock interview with a TA or ULA during Weeks 3-10. You must book your slot by Friday of Week 3.
+Mock interviews are worth **15% of your course grade** and provide an opportunity to practice technical problem-solving and communication skills in a supportive environment. You will complete one 20-minute mock interview with a TA or ULA during Weeks 3-10. You must book your slot by Friday of Week 3.
 
 **Timeline:**
 - **Weeks 1-2**: Watch Ed for an announcement with booking instructions and the link to reserve your slot
@@ -99,7 +99,7 @@ You will be asked to:
 
 ---
 
-## Grading Rubric (10% of course grade)
+## Grading Rubric (15% of course grade)
 
 Your performance will be evaluated across three sections. **The focus is on process and communication, not just correctness.**
 The grading rubric is available via the Caliber platform. Instructions to schedule your mock interview and view the rubric are posted on Ed and on Canvas.

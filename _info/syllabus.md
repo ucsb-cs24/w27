@@ -44,10 +44,10 @@ Ed (accessible via the course site on Canvas) is the main communication channel 
 - Make posts private if including significant code.
 
 ### Grading
-- **Programming Assignments**: 20% (labs + larger projects)
-- **Practice (Caliber Coding Practice/Homework)**: 10% (preparation for quizzes and mock interview)
-- **Quizzes**: 20% (3 quizzes during lecture, lowest quiz score replaced by final exam score if final score is higher)
+- **Practice (LeetCode, Caliber)**: 15% (preparation for quizzes and mock interview)
+- **Labs + PAs**: 15% (labs + larger programming assignments)
 - **Mock Interview**: 15%
+- **Quizzes**: 20% (3 quizzes during lecture, lowest quiz score replaced by final exam score if final score is higher)
 - **Final Exam**: 35%
 
 Grading follows standard scale.
@@ -61,7 +61,7 @@ Quizzes are given during lecture to help you stay on track and assess your under
 - **Make-ups**: No make-ups for missed quizzes; use the provision of final exam replacing the lowest quiz scores
 - **Content**: Mix of conceptual questions, code reading, and short coding problems
 
-###  Practice (Caliber Coding Practice/Homework) (10%)
+###  Practice (LeetCode, Caliber) (15%)
 Complete Caliber coding practice/homework to practice algorithmic problem-solving in preparation for quizzes and the mock interview.
 - **Setup**: Join the course on [Caliber](https://app.caliber.cs.ucsb.edu) using the course code posted on Ed and Canvas.
 - **Assignment & submission**: Coding practice problem sets and formative homework are assigned and submitted directly through Caliber by the posted deadlines. Each set is tied to recent lecture topics (e.g., linked lists, BSTs, stacks/queues, priority queues/hashtables, graph search).
